@@ -87,7 +87,7 @@ test = [
     "nanopyx[jupyter]",
     "nanopyx[optional]",
 ]
-optional=["dask<2024.2.0", "dask_image", "transonic"]
+optional=["dask<2026.7.0", "dask_image", "transonic"]
 cuda = ["cupy"] # should be manually installed by users according to their CUDA version https://docs.cupy.dev/en/stable/install.html
 numba=["numba"] # moved to manual install as numba may not be fully supported in the latest Python versions
 jupyter = [
